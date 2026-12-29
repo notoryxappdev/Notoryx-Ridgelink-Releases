@@ -6,7 +6,7 @@ Corresponding source, licensed under GPL-3.0-or-later, is published in the publi
 
 - Source: [notoryxappdev/Notoryx-Ridgelink](https://github.com/notoryxappdev/Notoryx-Ridgelink)
 - Releases: [github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases)
-- Current preview: [v0.5.0](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases/tag/v0.5.0)
+- Current preview: [v0.5.3](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases/tag/v0.5.3)
 
 Ridgelink is an original client that can connect to [Meshtastic®](https://meshtastic.org) radios and MeshCore companion radios. The product name is Ridgelink.
 
@@ -14,4 +14,4 @@ Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software co
 
 This project is not affiliated with or endorsed by the Meshtastic project.
 
-Preview builds are unsigned or debug-signed until a release keystore is set up. The static web client is in the source repository and is not published as a hosted site.
+Android preview APKs are signed with the public preview key for `app.ridgelink.debug` until a release keystore is set up. Desktop preview packages are unsigned unless certificate secrets are set. The static web client is in the source repository and is not published as a hosted site.
