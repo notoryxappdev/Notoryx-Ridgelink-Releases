@@ -6,7 +6,7 @@ Corresponding source, licensed under GPL-3.0-or-later, is published in the publi
 
 - Source: [notoryxappdev/Notoryx-Ridgelink](https://github.com/notoryxappdev/Notoryx-Ridgelink)
 - Releases: [github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases)
-- Current preview: [v0.5.3](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases/tag/v0.5.3)
+- Current preview: [v0.5.4](https://github.com/notoryxappdev/Notoryx-Ridgelink-Releases/releases/tag/v0.5.4)
 
 Ridgelink is an original client that can connect to [Meshtastic®](https://meshtastic.org) radios and MeshCore companion radios. The product name is Ridgelink.
 
